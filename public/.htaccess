@@ -1,0 +1,16 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Si le fichier physique existe (CSS, JS, images), le servir directement
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # CORRECTION: utiliser REQUEST_URI (pas ?url=) pour que le routeur PHP fonctionne
+    # Le [L] sans QSA préserve le REQUEST_URI original côté PHP
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+# Sécurité - Empêcher l'accès aux fichiers sensibles
+<FilesMatch "\.(env|log|sql|json|lock)$">
+    Deny from all
+</FilesMatch>

@@ -1,0 +1,1264 @@
+[12-Aug-2026 21:30:26 Europe/Berlin] PHP Warning:  include(C:\xampp nouveau\htdocs\senshop/views/home/index.php): Failed to open stream: No such file or directory in C:\xampp nouveau\htdocs\senshop\src\Controllers\HomeController.php on line 30
+[12-Aug-2026 21:30:26 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp nouveau\htdocs\senshop/views/home/index.php' for inclusion (include_path='C:\xampp nouveau\php\PEAR') in C:\xampp nouveau\htdocs\senshop\src\Controllers\HomeController.php on line 30
+[12-Aug-2026 21:30:26 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 17
+[12-Aug-2026 21:30:26 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 18
+[12-Aug-2026 21:30:26 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 19
+[12-Aug-2026 21:30:26 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 20
+[12-Aug-2026 21:30:26 Europe/Berlin] PHP Warning:  session_name(): Session name cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 24
+[12-Aug-2026 21:30:39 Europe/Berlin] PHP Warning:  include(C:\xampp nouveau\htdocs\senshop/views/home/index.php): Failed to open stream: No such file or directory in C:\xampp nouveau\htdocs\senshop\src\Controllers\HomeController.php on line 30
+[12-Aug-2026 21:30:39 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp nouveau\htdocs\senshop/views/home/index.php' for inclusion (include_path='C:\xampp nouveau\php\PEAR') in C:\xampp nouveau\htdocs\senshop\src\Controllers\HomeController.php on line 30
+[12-Aug-2026 21:30:39 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 17
+[12-Aug-2026 21:30:39 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 18
+[12-Aug-2026 21:30:39 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 19
+[12-Aug-2026 21:30:39 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 20
+[12-Aug-2026 21:30:39 Europe/Berlin] PHP Warning:  session_name(): Session name cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 24
+[12-Aug-2026 21:30:56 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 17
+[12-Aug-2026 21:30:56 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 18
+[12-Aug-2026 21:30:56 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 19
+[12-Aug-2026 21:30:56 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 20
+[12-Aug-2026 21:30:56 Europe/Berlin] PHP Warning:  session_name(): Session name cannot be changed when a session is active in C:\xampp nouveau\htdocs\senshop\config\session.php on line 24
+[12-Aug-2026 21:58:27 Europe/Berlin] === ROUTER DEBUG ===
+[12-Aug-2026 21:58:27 Europe/Berlin] URI: /login
+[12-Aug-2026 21:58:27 Europe/Berlin] Method: GET
+[12-Aug-2026 21:58:48 Europe/Berlin] === ROUTER DEBUG ===
+[12-Aug-2026 21:58:48 Europe/Berlin] URI: /login
+[12-Aug-2026 21:58:48 Europe/Berlin] Method: POST
+[12-Aug-2026 21:58:50 Europe/Berlin] === ROUTER DEBUG ===
+[12-Aug-2026 21:58:50 Europe/Berlin] URI: /login
+[12-Aug-2026 21:58:50 Europe/Berlin] Method: GET
+[12-Aug-2026 22:05:05 Europe/Berlin] === ROUTER DEBUG ===
+[12-Aug-2026 22:05:05 Europe/Berlin] URI: /login
+[12-Aug-2026 22:05:05 Europe/Berlin] Method: GET
+[12-Aug-2026 22:05:26 Europe/Berlin] === ROUTER DEBUG ===
+[12-Aug-2026 22:05:26 Europe/Berlin] URI: /login
+[12-Aug-2026 22:05:26 Europe/Berlin] Method: POST
+[12-Aug-2026 22:05:28 Europe/Berlin] === ROUTER DEBUG ===
+[12-Aug-2026 22:05:28 Europe/Berlin] URI: /login
+[12-Aug-2026 22:05:28 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:42 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:42 Europe/Berlin] URI: /
+[13-Aug-2026 01:48:42 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/iphone15.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/tshirt.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/levis.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/canape.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/galaxys24.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/macbookpro.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/lampe.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/iphone15.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/tshirt.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/creme.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:48:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:48:44 Europe/Berlin] URI: /uploads/products/galaxys24.jpg
+[13-Aug-2026 01:48:44 Europe/Berlin] Method: GET
+[13-Aug-2026 01:49:05 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:49:05 Europe/Berlin] URI: /login
+[13-Aug-2026 01:49:05 Europe/Berlin] Method: GET
+[13-Aug-2026 01:50:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:50:55 Europe/Berlin] URI: /login
+[13-Aug-2026 01:50:55 Europe/Berlin] Method: POST
+[13-Aug-2026 01:50:57 Europe/Berlin] LOGIN: tentative pour email=admin@ecom.sn
+[13-Aug-2026 01:50:57 Europe/Berlin] LOGIN: connexion réussie pour admin@ecom.sn, rôle=admin
+[13-Aug-2026 01:50:57 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:50:57 Europe/Berlin] URI: /admin
+[13-Aug-2026 01:50:57 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:35 Europe/Berlin] URI: /admin/products
+[13-Aug-2026 01:51:35 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/galaxys24.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/iphone15.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/macbookpro.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/tshirt.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/levis.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/lampe.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/creme.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/corde.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/rouge.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:37 Europe/Berlin] URI: /admin/canape.jpg
+[13-Aug-2026 01:51:37 Europe/Berlin] Method: GET
+[13-Aug-2026 01:51:40 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:51:40 Europe/Berlin] URI: /admin/categories
+[13-Aug-2026 01:51:40 Europe/Berlin] Method: GET
+[13-Aug-2026 01:52:14 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:52:14 Europe/Berlin] URI: /admin/orders
+[13-Aug-2026 01:52:14 Europe/Berlin] Method: GET
+[13-Aug-2026 01:52:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:52:24 Europe/Berlin] URI: /admin/users
+[13-Aug-2026 01:52:24 Europe/Berlin] Method: GET
+[13-Aug-2026 01:52:26 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:52:26 Europe/Berlin] URI: /admin/users
+[13-Aug-2026 01:52:26 Europe/Berlin] Method: GET
+[13-Aug-2026 01:52:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:52:28 Europe/Berlin] URI: /admin/users
+[13-Aug-2026 01:52:28 Europe/Berlin] Method: GET
+[13-Aug-2026 01:52:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:52:34 Europe/Berlin] URI: /admin/coupons
+[13-Aug-2026 01:52:34 Europe/Berlin] Method: GET
+[13-Aug-2026 01:52:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method Senshop\Models\Coupon::count() in C:\xampp nouveau\htdocs\senshop\src\Controllers\CouponController.php:31
+Stack trace:
+#0 C:\xampp nouveau\htdocs\senshop\public\index.php(90): Senshop\Controllers\CouponController->index(Array)
+#1 C:\xampp nouveau\htdocs\senshop\public\index.php(107): Router->dispatch()
+#2 {main}
+  thrown in C:\xampp nouveau\htdocs\senshop\src\Controllers\CouponController.php on line 31
+[13-Aug-2026 01:52:40 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:52:40 Europe/Berlin] URI: /admin/coupons
+[13-Aug-2026 01:52:40 Europe/Berlin] Method: GET
+[13-Aug-2026 01:52:42 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method Senshop\Models\Coupon::count() in C:\xampp nouveau\htdocs\senshop\src\Controllers\CouponController.php:31
+Stack trace:
+#0 C:\xampp nouveau\htdocs\senshop\public\index.php(90): Senshop\Controllers\CouponController->index(Array)
+#1 C:\xampp nouveau\htdocs\senshop\public\index.php(107): Router->dispatch()
+#2 {main}
+  thrown in C:\xampp nouveau\htdocs\senshop\src\Controllers\CouponController.php on line 31
+[13-Aug-2026 01:52:47 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:52:47 Europe/Berlin] URI: /admin/audit
+[13-Aug-2026 01:52:47 Europe/Berlin] Method: GET
+[13-Aug-2026 01:52:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:52:55 Europe/Berlin] URI: /admin/coupons
+[13-Aug-2026 01:52:55 Europe/Berlin] Method: GET
+[13-Aug-2026 01:52:57 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method Senshop\Models\Coupon::count() in C:\xampp nouveau\htdocs\senshop\src\Controllers\CouponController.php:31
+Stack trace:
+#0 C:\xampp nouveau\htdocs\senshop\public\index.php(90): Senshop\Controllers\CouponController->index(Array)
+#1 C:\xampp nouveau\htdocs\senshop\public\index.php(107): Router->dispatch()
+#2 {main}
+  thrown in C:\xampp nouveau\htdocs\senshop\src\Controllers\CouponController.php on line 31
+[13-Aug-2026 01:57:57 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:57:57 Europe/Berlin] URI: /admin/coupons
+[13-Aug-2026 01:57:57 Europe/Berlin] Method: GET
+[13-Aug-2026 01:58:01 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 01:58:01 Europe/Berlin] URI: /admin/coupons
+[13-Aug-2026 01:58:01 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:00 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:00 Europe/Berlin] URI: /admin/audit
+[13-Aug-2026 02:00:00 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:14 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:14 Europe/Berlin] URI: /admin/products
+[13-Aug-2026 02:00:14 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/galaxys24.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/iphone15.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/macbookpro.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/tshirt.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/rouge.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/creme.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/lampe.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/canape.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/corde.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:16 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:16 Europe/Berlin] URI: /admin/levis.jpg
+[13-Aug-2026 02:00:16 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:18 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:18 Europe/Berlin] URI: /admin
+[13-Aug-2026 02:00:18 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:27 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:27 Europe/Berlin] URI: /logout
+[13-Aug-2026 02:00:27 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:29 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:29 Europe/Berlin] URI: /login
+[13-Aug-2026 02:00:29 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:51 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:51 Europe/Berlin] URI: /login
+[13-Aug-2026 02:00:51 Europe/Berlin] Method: POST
+[13-Aug-2026 02:00:53 Europe/Berlin] LOGIN: tentative pour email=client@ecom.sn
+[13-Aug-2026 02:00:53 Europe/Berlin] LOGIN: connexion réussie pour client@ecom.sn, rôle=standard
+[13-Aug-2026 02:00:53 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:53 Europe/Berlin] URI: /shop
+[13-Aug-2026 02:00:53 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /galaxys24.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /creme.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /macbookpro.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /rouge.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /corde.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:00:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:00:55 Europe/Berlin] URI: /lampe.jpg
+[13-Aug-2026 02:00:55 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:09 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:09 Europe/Berlin] URI: /orders
+[13-Aug-2026 02:01:09 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:15 Europe/Berlin] URI: /profile
+[13-Aug-2026 02:01:15 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:25 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:25 Europe/Berlin] URI: /shop
+[13-Aug-2026 02:01:25 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /galaxys24.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /macbookpro.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /lampe.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /creme.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /corde.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:28 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:28 Europe/Berlin] URI: /rouge.jpg
+[13-Aug-2026 02:01:28 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:35 Europe/Berlin] URI: /product/10
+[13-Aug-2026 02:01:35 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:37 Europe/Berlin] URI: /product/corde.jpg
+[13-Aug-2026 02:01:37 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:47 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:47 Europe/Berlin] URI: /logout
+[13-Aug-2026 02:01:47 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:50 Europe/Berlin] URI: /login
+[13-Aug-2026 02:01:50 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:56 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:56 Europe/Berlin] URI: /
+[13-Aug-2026 02:01:56 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:58 Europe/Berlin] URI: /uploads/products/tshirt.jpg
+[13-Aug-2026 02:01:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:58 Europe/Berlin] URI: /uploads/products/iphone15.jpg
+[13-Aug-2026 02:01:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:58 Europe/Berlin] URI: /uploads/products/levis.jpg
+[13-Aug-2026 02:01:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:58 Europe/Berlin] URI: /uploads/products/canape.jpg
+[13-Aug-2026 02:01:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:59 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:59 Europe/Berlin] URI: /uploads/products/macbookpro.jpg
+[13-Aug-2026 02:01:59 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:59 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:59 Europe/Berlin] URI: /uploads/products/creme.jpg
+[13-Aug-2026 02:01:59 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:59 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:59 Europe/Berlin] URI: /uploads/products/galaxys24.jpg
+[13-Aug-2026 02:01:59 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:59 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:59 Europe/Berlin] URI: /uploads/products/lampe.jpg
+[13-Aug-2026 02:01:59 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:59 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:59 Europe/Berlin] URI: /uploads/products/tshirt.jpg
+[13-Aug-2026 02:01:59 Europe/Berlin] Method: GET
+[13-Aug-2026 02:01:59 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:01:59 Europe/Berlin] URI: /uploads/products/iphone15.jpg
+[13-Aug-2026 02:01:59 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:14 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:14 Europe/Berlin] URI: /cart
+[13-Aug-2026 02:02:14 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:22 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:22 Europe/Berlin] URI: /register
+[13-Aug-2026 02:02:22 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:56 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:56 Europe/Berlin] URI: /shop
+[13-Aug-2026 02:02:56 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /creme.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /galaxys24.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /macbookpro.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /rouge.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /corde.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /lampe.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 02:02:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 02:02:58 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 02:02:58 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:47 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:47 Europe/Berlin] URI: /shop
+[13-Aug-2026 19:39:47 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /macbookpro.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /galaxys24.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /rouge.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /creme.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /lampe.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /corde.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:39:50 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:39:50 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 19:39:50 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:45 Europe/Berlin] URI: /shop
+[13-Aug-2026 19:40:45 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /galaxys24.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /macbookpro.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /lampe.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /creme.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /rouge.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /corde.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:48 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 19:40:48 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:52 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:52 Europe/Berlin] URI: /shop
+[13-Aug-2026 19:40:52 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /macbookpro.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /galaxys24.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /corde.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /lampe.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /rouge.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /creme.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /tshirt.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /iphone15.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /levis.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 19:40:55 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 19:40:55 Europe/Berlin] URI: /canape.jpg
+[13-Aug-2026 19:40:55 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:09 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:09 Europe/Berlin] URI: /shop
+[13-Aug-2026 20:13:09 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:14 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:14 Europe/Berlin] URI: /shop
+[13-Aug-2026 20:13:14 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:20 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:20 Europe/Berlin] URI: /
+[13-Aug-2026 20:13:20 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:13:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:13:23 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:13:23 Europe/Berlin] Method: GET
+[13-Aug-2026 20:14:20 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:14:20 Europe/Berlin] URI: /uploads/products/rougr.jpg
+[13-Aug-2026 20:14:20 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:29 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:29 Europe/Berlin] URI: /
+[13-Aug-2026 20:24:29 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:31 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:31 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:24:31 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:31 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:31 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:24:31 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:31 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:31 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:24:31 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:31 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:31 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:24:31 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:31 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:31 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:24:31 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:31 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:31 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:24:31 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:31 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:31 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:24:31 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:31 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:31 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:24:31 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:32 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:32 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:24:32 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:32 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:32 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:24:32 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:32 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:32 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:24:32 Europe/Berlin] Method: GET
+[13-Aug-2026 20:24:32 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:24:32 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:24:32 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:13 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:13 Europe/Berlin] URI: /
+[13-Aug-2026 20:25:13 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:25:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:25:15 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:25:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:13 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:13 Europe/Berlin] URI: /
+[13-Aug-2026 20:27:13 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:15 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:27:15 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:42 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:42 Europe/Berlin] URI: /
+[13-Aug-2026 20:27:42 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:27:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:27:45 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:27:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:31 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:31 Europe/Berlin] URI: /
+[13-Aug-2026 20:35:31 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:34 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:34 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:35:34 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:43 Europe/Berlin] URI: /
+[13-Aug-2026 20:35:43 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:45 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:35:45 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:56 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:56 Europe/Berlin] URI: /
+[13-Aug-2026 20:35:56 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:35:58 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:35:58 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:35:58 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:18 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:18 Europe/Berlin] URI: /
+[13-Aug-2026 20:43:18 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:20 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:20 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:43:20 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:20 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:20 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:43:20 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:21 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:21 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:43:21 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:27 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:27 Europe/Berlin] URI: /
+[13-Aug-2026 20:43:27 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:29 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:29 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:43:29 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:29 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:29 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:43:29 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:30 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:43:30 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:30 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:43:30 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:30 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:43:30 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:30 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:43:30 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:30 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:43:30 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:30 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:43:30 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:30 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:43:30 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:30 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:43:30 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:30 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:43:30 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:39 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:39 Europe/Berlin] URI: /
+[13-Aug-2026 20:43:39 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:41 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:41 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:43:41 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:41 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:41 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:43:41 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:41 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:41 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:43:41 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:41 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:41 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:43:41 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:41 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:41 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:43:41 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:41 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:41 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:43:41 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:41 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:41 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:43:41 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:41 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:41 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:43:41 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:42 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:42 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:43:42 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:42 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:42 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:43:42 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:42 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:42 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:43:42 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:42 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:42 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:43:42 Europe/Berlin] Method: GET
+[13-Aug-2026 20:43:49 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:43:49 Europe/Berlin] URI: /product/2
+[13-Aug-2026 20:43:49 Europe/Berlin] Method: GET
+[13-Aug-2026 20:44:00 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:44:00 Europe/Berlin] URI: /product/1
+[13-Aug-2026 20:44:00 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:32 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:32 Europe/Berlin] URI: /
+[13-Aug-2026 20:49:32 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:35 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 20:49:35 Europe/Berlin] Method: GET
+[13-Aug-2026 20:49:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:49:38 Europe/Berlin] URI: /product/4
+[13-Aug-2026 20:49:38 Europe/Berlin] Method: GET
+[13-Aug-2026 20:50:53 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 20:50:53 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 20:50:53 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:22 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:22 Europe/Berlin] URI: /
+[13-Aug-2026 21:04:22 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:24 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 21:04:24 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:36 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:36 Europe/Berlin] URI: /
+[13-Aug-2026 21:04:36 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:38 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 21:04:38 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:41 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:41 Europe/Berlin] URI: /
+[13-Aug-2026 21:04:41 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/jeans_levis_501.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/crme_hydratante.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/canap_en_cuir.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/t-shirt_uniqlo.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/iphone_15_pro.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/lampe_de_bureau.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/macbook_pro_16.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:04:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:04:43 Europe/Berlin] URI: /uploads/products//uploads/products/samsung_galaxy_s24.jpg
+[13-Aug-2026 21:04:43 Europe/Berlin] Method: GET
+[13-Aug-2026 21:27:36 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:27:36 Europe/Berlin] URI: /
+[13-Aug-2026 21:27:36 Europe/Berlin] Method: GET
+[13-Aug-2026 21:28:01 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:28:01 Europe/Berlin] URI: /login
+[13-Aug-2026 21:28:01 Europe/Berlin] Method: GET
+[13-Aug-2026 21:28:20 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:28:20 Europe/Berlin] URI: /login
+[13-Aug-2026 21:28:20 Europe/Berlin] Method: POST
+[13-Aug-2026 21:28:23 Europe/Berlin] LOGIN: tentative pour email=admin@ecom.sn
+[13-Aug-2026 21:28:23 Europe/Berlin] LOGIN: connexion réussie pour admin@ecom.sn, rôle=admin
+[13-Aug-2026 21:28:23 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:28:23 Europe/Berlin] URI: /admin
+[13-Aug-2026 21:28:23 Europe/Berlin] Method: GET
+[13-Aug-2026 21:28:30 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:28:30 Europe/Berlin] URI: /admin
+[13-Aug-2026 21:28:30 Europe/Berlin] Method: GET
+[13-Aug-2026 21:28:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:28:37 Europe/Berlin] URI: /admin/products
+[13-Aug-2026 21:28:37 Europe/Berlin] Method: GET
+[13-Aug-2026 21:28:52 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:28:52 Europe/Berlin] URI: /admin/categories
+[13-Aug-2026 21:28:52 Europe/Berlin] Method: GET
+[13-Aug-2026 21:28:56 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:28:56 Europe/Berlin] URI: /admin/orders
+[13-Aug-2026 21:28:56 Europe/Berlin] Method: GET
+[13-Aug-2026 21:29:01 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:29:01 Europe/Berlin] URI: /admin/users
+[13-Aug-2026 21:29:01 Europe/Berlin] Method: GET
+[13-Aug-2026 21:29:07 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:29:07 Europe/Berlin] URI: /admin/coupons
+[13-Aug-2026 21:29:07 Europe/Berlin] Method: GET
+[13-Aug-2026 21:29:20 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:29:20 Europe/Berlin] URI: /admin/audit
+[13-Aug-2026 21:29:20 Europe/Berlin] Method: GET
+[13-Aug-2026 21:29:35 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:29:35 Europe/Berlin] URI: /logout
+[13-Aug-2026 21:29:35 Europe/Berlin] Method: GET
+[13-Aug-2026 21:29:37 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:29:37 Europe/Berlin] URI: /login
+[13-Aug-2026 21:29:37 Europe/Berlin] Method: GET
+[13-Aug-2026 21:29:44 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 21:29:44 Europe/Berlin] URI: /
+[13-Aug-2026 21:29:44 Europe/Berlin] Method: GET
+[13-Aug-2026 22:18:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:18:45 Europe/Berlin] URI: /login
+[13-Aug-2026 22:18:45 Europe/Berlin] Method: GET
+[13-Aug-2026 22:18:57 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:18:57 Europe/Berlin] URI: /register
+[13-Aug-2026 22:18:57 Europe/Berlin] Method: GET
+[13-Aug-2026 22:20:13 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:20:13 Europe/Berlin] URI: /product/4
+[13-Aug-2026 22:20:13 Europe/Berlin] Method: GET
+[13-Aug-2026 22:20:56 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:20:56 Europe/Berlin] URI: /category/9
+[13-Aug-2026 22:20:56 Europe/Berlin] Method: GET
+[13-Aug-2026 22:20:58 Europe/Berlin] PHP Warning:  include(C:\xampp nouveau\htdocs\senshop/views/shop/category.php): Failed to open stream: No such file or directory in C:\xampp nouveau\htdocs\senshop\src\Controllers\ShopController.php on line 114
+[13-Aug-2026 22:20:58 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp nouveau\htdocs\senshop/views/shop/category.php' for inclusion (include_path='C:\xampp nouveau\php\PEAR') in C:\xampp nouveau\htdocs\senshop\src\Controllers\ShopController.php on line 114
+[13-Aug-2026 22:27:08 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:27:08 Europe/Berlin] URI: /login
+[13-Aug-2026 22:27:08 Europe/Berlin] Method: GET
+[13-Aug-2026 22:28:13 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:28:13 Europe/Berlin] URI: /login
+[13-Aug-2026 22:28:13 Europe/Berlin] Method: POST
+[13-Aug-2026 22:28:15 Europe/Berlin] LOGIN: tentative pour email=admin@ecom.sn
+[13-Aug-2026 22:28:15 Europe/Berlin] LOGIN: connexion réussie pour admin@ecom.sn, rôle=admin
+[13-Aug-2026 22:28:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:28:15 Europe/Berlin] URI: /admin
+[13-Aug-2026 22:28:15 Europe/Berlin] Method: GET
+[13-Aug-2026 22:30:29 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:30:29 Europe/Berlin] URI: /admin/orders
+[13-Aug-2026 22:30:29 Europe/Berlin] Method: GET
+[13-Aug-2026 22:30:47 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:30:47 Europe/Berlin] URI: /admin/coupons
+[13-Aug-2026 22:30:47 Europe/Berlin] Method: GET
+[13-Aug-2026 22:30:49 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:30:49 Europe/Berlin] URI: /admin/coupons
+[13-Aug-2026 22:30:49 Europe/Berlin] Method: GET
+[13-Aug-2026 22:31:04 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:31:04 Europe/Berlin] URI: /admin/audit
+[13-Aug-2026 22:31:04 Europe/Berlin] Method: GET
+[13-Aug-2026 22:33:43 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:33:43 Europe/Berlin] URI: /admin/products
+[13-Aug-2026 22:33:43 Europe/Berlin] Method: GET
+[13-Aug-2026 22:34:09 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:34:09 Europe/Berlin] URI: /admin/products
+[13-Aug-2026 22:34:09 Europe/Berlin] Method: GET
+[13-Aug-2026 22:34:14 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:34:14 Europe/Berlin] URI: /admin/categories
+[13-Aug-2026 22:34:14 Europe/Berlin] Method: GET
+[13-Aug-2026 22:34:24 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:34:24 Europe/Berlin] URI: /admin/orders
+[13-Aug-2026 22:34:24 Europe/Berlin] Method: GET
+[13-Aug-2026 22:34:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:34:38 Europe/Berlin] URI: /admin/coupons
+[13-Aug-2026 22:34:38 Europe/Berlin] Method: GET
+[13-Aug-2026 22:34:45 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:34:45 Europe/Berlin] URI: /logout
+[13-Aug-2026 22:34:45 Europe/Berlin] Method: GET
+[13-Aug-2026 22:34:48 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:34:48 Europe/Berlin] URI: /login
+[13-Aug-2026 22:34:48 Europe/Berlin] Method: GET
+[13-Aug-2026 22:35:15 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:35:15 Europe/Berlin] URI: /login
+[13-Aug-2026 22:35:15 Europe/Berlin] Method: POST
+[13-Aug-2026 22:35:17 Europe/Berlin] LOGIN: tentative pour email=client@ecom.sn
+[13-Aug-2026 22:35:17 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:35:17 Europe/Berlin] URI: /login
+[13-Aug-2026 22:35:17 Europe/Berlin] LOGIN: connexion réussie pour client@ecom.sn, rôle=standard
+[13-Aug-2026 22:35:17 Europe/Berlin] Method: POST
+[13-Aug-2026 22:35:19 Europe/Berlin] LOGIN: tentative pour email=client@ecom.sn
+[13-Aug-2026 22:35:19 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:35:19 Europe/Berlin] LOGIN: connexion réussie pour client@ecom.sn, rôle=standard
+[13-Aug-2026 22:35:19 Europe/Berlin] URI: /login
+[13-Aug-2026 22:35:19 Europe/Berlin] Method: POST
+[13-Aug-2026 22:35:21 Europe/Berlin] LOGIN: tentative pour email=client@ecom.sn
+[13-Aug-2026 22:35:22 Europe/Berlin] LOGIN: connexion réussie pour client@ecom.sn, rôle=standard
+[13-Aug-2026 22:35:22 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:35:22 Europe/Berlin] URI: /shop
+[13-Aug-2026 22:35:22 Europe/Berlin] Method: GET
+[13-Aug-2026 22:36:17 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:36:17 Europe/Berlin] URI: /cart
+[13-Aug-2026 22:36:17 Europe/Berlin] Method: GET
+[13-Aug-2026 22:36:57 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:36:57 Europe/Berlin] URI: /logout
+[13-Aug-2026 22:36:57 Europe/Berlin] Method: GET
+[13-Aug-2026 22:36:59 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:36:59 Europe/Berlin] URI: /login
+[13-Aug-2026 22:36:59 Europe/Berlin] Method: GET
+[13-Aug-2026 22:37:38 Europe/Berlin] === ROUTER DEBUG ===
+[13-Aug-2026 22:37:38 Europe/Berlin] URI: /register
+[13-Aug-2026 22:37:38 Europe/Berlin] Method: GET
+[14-Aug-2026 01:01:21 Europe/Berlin] === ROUTER DEBUG ===
+[14-Aug-2026 01:01:21 Europe/Berlin] URI: /login
+[14-Aug-2026 01:01:21 Europe/Berlin] Method: GET
+[14-Aug-2026 01:02:28 Europe/Berlin] === ROUTER DEBUG ===
+[14-Aug-2026 01:02:28 Europe/Berlin] URI: /login
+[14-Aug-2026 01:02:28 Europe/Berlin] Method: POST
+[14-Aug-2026 01:02:30 Europe/Berlin] LOGIN: tentative pour email=admin@ecom.sn
+[14-Aug-2026 01:02:30 Europe/Berlin] LOGIN: connexion réussie pour admin@ecom.sn, rôle=admin
+[14-Aug-2026 01:02:30 Europe/Berlin] === ROUTER DEBUG ===
+[14-Aug-2026 01:02:30 Europe/Berlin] URI: /admin
+[14-Aug-2026 01:02:30 Europe/Berlin] Method: GET
+[14-Aug-2026 01:03:57 Europe/Berlin] === ROUTER DEBUG ===
+[14-Aug-2026 01:03:57 Europe/Berlin] URI: /admin/products
+[14-Aug-2026 01:03:57 Europe/Berlin] Method: GET

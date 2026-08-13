@@ -1,0 +1,17 @@
+{
+    "name": "senshop/ecommerce",
+    "description": "Plateforme e-commerce pour PME sénégalaise",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.8",
+        "tecnickcom/tcpdf": "^6.6",
+        "phpoffice/phpspreadsheet": "^1.29",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Senshop\\": "src/"
+        }
+    }
+}
